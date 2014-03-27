@@ -2,13 +2,13 @@
 
 #### MaidSafe Website wiki
 
-**Requirements **
+**Requirements**
 
 The new website structure requires Template Toolkit to be on your machine in order to run the ttree script. Depending on your setup you can acquire the script and follow the instructions from this link http://www.template-toolkit.org/download/. 
 
 **Build Process**
 
-Once you have the Toolkit installed you should be able to run the ttree script from Terminal (MacOS), Command Prompt (Windows) etc this should create a .ttreec file (hidden) in your home directory. You aren’t required to do anything to this file as it’s the websites config file that’s used for updating. The website/projects config file is located in the root of the repository (ttree.cfg).
+Once you have the Toolkit installed you should be able to run the ttree script from Terminal, Command Prompt etc this should create a .ttreec file (hidden) in your home directory. You aren’t required to do anything to this file as it’s the websites config file that’s used for updating. The website/projects config file is located in the root of the repository (ttree.cfg).
 
 **Update Instructions**
 
