@@ -18,4 +18,5 @@ Once updated, review commit details and proceed to commit as usual. Updates will
 
 *Please note
 If a template has been processed previously, ttree will compare the modification times of the source and destination files. If the source template (or one it is dependant on) has not been modified more recently than the generated output file then ttree will not process it. The -a (all) option can be used to force ttree to process all files regardless of modification time. 
+
 $ tree -a
