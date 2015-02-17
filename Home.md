@@ -2,21 +2,49 @@
 
 #### Requirements
 
-The new website structure requires Template Toolkit to be on your machine in order to run the ttree script. Depending on your setup you can acquire the script and follow the instructions from this link http://www.template-toolkit.org/download/. 
+The new website structure requires  Nodejs, Ruby, Jekyll to be installed on your machine in order to build the website.
+
+**Jekyll (Linux/MAC):** http://jekyllrb.com/docs/installation/
+
+**Jekyll (Windows):** http://jekyll-windows.juthilo.com
 
 #### Build Process
 
-Once you have the Toolkit installed you should be able to run the ttree script from Terminal, Command Prompt etc this should create a .ttreec file (hidden) in your home directory. You aren’t required to do anything to this file as it’s the websites config file that’s used for updating. The website/projects config file is located in the root of the repository (ttree.cfg).
+Clone the repository and checkout to the `next` branch. `next` branch is where you'd want to make any updates from. Run `npm install && bower install`.
+Once you have the dependencies installed you should be able to run the grunt scripts from Terminal, Command Prompt etc.
+
+#### Grunt scripts
+**1. grunt serve:**
+
+Serves the files from the app folder
+
+**2. grunt serve:dist**
+
+Serves the files from the dist folder (Minified files)
+
+**3. grunt test:**
+
+Runs linters, link checker and w3c validations
+
+**4. grunt build:**
+
+Builds the distributable files under the dist folder
+
+**5. grunt pr:**
+
+Lists the current open Pull Requests. Selected PR is then checked out and served locally for testing.
+
+**6. grunt clean-branch:**
+
+List the local branches to delete
 
 #### Update Instructions
 
-When updating the website you want to update the files that live in the **“src”** folder(do **NOT** edit the files in the root of the repository manually as they will be overwritten by the tool). This folder contains the source content for the site. In each file you will see tags which refer to the various template files the page needs to render successfully when ttree is run (i.e. [% INCLUDE header %]). More information on the template structure can be found at this link http://www.template-toolkit.org/docs/tutorial/Web.html.
+Please use the `next` branch to make any updates and not `master` branch directly.
 
-When you have made the updates and you wish to render and run ttree, make sure you are in the websites git repository and type **ttree -f ttree.cfg**. The ttree.cfg file contains the relative paths to the src, lib and destination folders. When run successfully you should see a summary of what files have been processes, copied, linked or skipped.
+Update the files in the app folder (folders starting with `_` will not be copied to the dist folder).
+`_includes` folder will host dependencies that can be called in the layouts as and when needed
+`_layouts` folder will host the common layouts used in the website. Layouts are called from the templates
 
-Once updated, review commit details and proceed to commit as usual. Updates will be reflected on the live site in a few mins(~5 mins)
-
-*Please note
-If a template has been processed previously, ttree will compare the modification times of the source and destination files. If the source template (or one it is dependant on) has not been modified more recently than the generated output file then ttree will not process it. The -a (all) option can be used to force ttree to process all files regardless of modification time. 
-
-**$ tree -a**
+_**Note:**_
+     The files added inside `_includes` folder should also be added to the `app/bundler.html` file.
