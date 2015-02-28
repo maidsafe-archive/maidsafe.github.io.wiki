@@ -10,7 +10,7 @@ The new website structure requires  Nodejs, Ruby, Jekyll to be installed on your
 
 #### Build Process
 
-Clone the repository and checkout to the `next` branch. `next` branch is where you'd want to make any updates from. Run `npm install && bower install`.
+Fork this repo & clone your fork locally. Checkout to the `next` branch. `next` branch is where you'd want to make any updates from. Run `npm install && bower install`.
 Once you have the dependencies installed you should be able to run the grunt scripts from Terminal, Command Prompt etc.
 
 #### Grunt scripts
